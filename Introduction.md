@@ -1,6 +1,6 @@
 # Introduction
 
-Unimex.Network is a large-scale ambitious project, setting out to redefine leverage and decentralised finance as a whole.
+**Unimex.Network** is a large-scale ambitious project, setting out to redefine leverage and decentralised finance as a whole.
 
 ## What is Unimex.Network?
 
@@ -12,11 +12,11 @@ While the ecosystem contains several tokens, everything feeds back into the UMX 
 
 ## The Unimex Network currently consists of three projects:
 
-Unimex Protocol - Unimex.Trade - an on-chain token exchange with up to 10x leverage for bears, bulls, whales, and day traders. The token is UMX on Ethereum, which is also the central token of the entire ecosystem itself.
+**Unimex Protocol** - Unimex.Trade - an on-chain token exchange with up to 10x leverage for bears, bulls, whales, and day traders. The token is UMX on Ethereum, which is also the central token of the entire ecosystem itself.
  
-Degen Protocol - Degen.Trade - an on-chain (+ layer 2) token exchange with up to 1000x leverage for apes, risk-takers and speculators. The token is DGN on Binance Smart Chain.
+**Degen Protocol** - Degen.Trade - an on-chain (+ layer 2) token exchange with up to 1000x leverage for apes, risk-takers and speculators. The token is DGN on Binance Smart Chain.
 
 
-Farm Space - Farm.Space - a unique farming system that receives an amount of Unimex.Trade dividends. It includes a Black Hole Mechanism, which is a form of trustless on-chain lottery. It includes support for staking DGN, and the farming token is SPACE.
+**Farm Space** - Farm.Space - a unique farming system that receives an amount of Unimex.Trade dividends. It includes a Black Hole Mechanism, which is a form of trustless on-chain lottery. It includes support for staking DGN, and the farming token is SPACE.
 
 The first and main project of the Unimex Network is the Unimex Protocol, which can be accessed through the graphical web interface at Unimex.Trade.
